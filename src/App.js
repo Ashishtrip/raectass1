@@ -64,7 +64,7 @@ function App() {
   return (
     <div style={{padding: '20px', fontFamily: 'Arial'}}>
       
-      <h1>My React Tasks - by Ashish (beginner)</h1>
+      <h1>My React Tasks - by Ashish</h1>
       
       {/* Task 1: Personal Info with JSX */}
       <div style={{margin: '20px 0', padding: '20px', border: '2px solid blue'}}>
